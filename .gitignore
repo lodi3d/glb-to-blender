@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+.godot/
+node_modules/
+.venv/
+*.egg-info/
+.env*
+/build/
+/dist/
+/out/
