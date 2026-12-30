@@ -1,0 +1,45 @@
+{
+  "client": "Codex",
+  "service": "Tripo Studio MCP",
+  "reference_sha256": "774d6c8798418df1de0f129db175b301cb98ef37a7287d1917f7b6f30e1b4509",
+  "source": "AI-generated reference. Single image to model, no starting mesh.",
+  "tasks": [
+    {
+      "task_type": "image_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T21:49:03.283Z",
+      "finish_time": "2026-12-30T21:50:15.414Z",
+      "family": "hd",
+      "texture": true,
+      "texture_quality": "standard",
+      "pbr": true,
+      "face_limit": 18000
+    },
+    {
+      "task_type": "export_model",
+      "model_version": "default",
+      "status": "success",
+      "create_time": "2026-12-30T21:50:19.295Z",
+      "finish_time": "2026-12-30T21:50:19.295Z",
+      "format": "glb"
+    }
+  ],
+  "export_sha256": "9f4c2d9dc0f74a04150ea3b6c7c92e6ea4d1ae025a6bd6fc4149ab79230ef200",
+  "fixture_sha256": "9d28dcb1779924eec33871201725b45b6914218f9dfe746e52a715948579ffd5",
+  "blender": "5.2.2 LTS",
+  "blender_check": "The compressed and decoded meshes passed the same two-process check. Only source_sha256 differed in the JSON.",
+  "validator": {
+    "numErrors": 0,
+    "numWarnings": 1,
+    "numInfos": 0,
+    "issues": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  }
+}

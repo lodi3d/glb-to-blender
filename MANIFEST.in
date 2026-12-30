@@ -1,0 +1,5 @@
+include README.md PACKAGE.md LICENSE
+prune examples
+prune docs
+prune tests
+global-exclude *.py[cod]
