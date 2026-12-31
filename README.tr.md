@@ -30,14 +30,14 @@ Yalnızca en alt noktayı zemine taşıyınca çanta kenarı üzerinde kaldı. 1
 
 [Ölçüm sonuçları](docs/results.md) · [İş akışı ve sorun giderme](docs/workflow.md) · [Ajan talimatları](SKILL.md) · [Python CLI](PACKAGE.md)
 
-## Kendi modelinizi oluşturun
+## Kendi modelinizi kontrol edin
 
-Bağımlılıkları yükledikten sonra örneği çevrimdışı çalıştırabilirsiniz. Yeni model için uyumlu bir ajanda Tripo Studio MCP kullanın. Yalnızca bağlantı kurulmamışsa aşağıdaki isteği yapıştırın.
+Proje kökünde `model.glb` yerine kendi dosyanızın yolunu yazın.
 
-```text
-Install Tripo Studio MCP for me. Install the Skill from https://github.com/Tripo-Developer/Tripo-Studio-MCP and connect to https://msapi.tripo3d.ai/mcp using OAuth. Open the browser for sign-in, then verify the tools are available.
+```sh
+python -m glb_to_blender model.glb --width-m 0.38 --preview --out out/my-model
 ```
 
-Tarayıcıda oturum açıp araçları kontrol edin. Bulut görevinden önce girdileri ve tahmini kredi tutarını doğrulayın. Sohbette oturum bilgilerinizi paylaşmayın.
+`out/my-model/asset.blend` · `out/my-model/preview.png` · `out/my-model/report.json`
 
-[Tripo Studio MCP · Bağlantı kılavuzu](https://studio.tripo3d.ai/mcp?utm_source=github&utm_medium=referral&utm_campaign=geo_2027w01&utm_content=m33_github_readme_v1) · [Yapay zekâ ile üretilen örnek](NOTICE.md) · [JSON](docs/run.json)
+[Yapay zekâ ile üretilen örnek](NOTICE.md) · [JSON](docs/run.json)

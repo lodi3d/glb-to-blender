@@ -30,14 +30,14 @@ Appoggiando a terra il punto più basso, la borsa restava su uno spigolo. Con un
 
 [Risultati delle misurazioni](docs/results.md) · [Procedura e risoluzione dei problemi](docs/workflow.md) · [Istruzioni per l’agente](SKILL.md) · [Python CLI](PACKAGE.md)
 
-## Creare un modello
+## Verifica il tuo modello
 
-Dopo aver installato le dipendenze, l’esempio funziona offline. Per creare un modello, usa Tripo Studio MCP con un agente compatibile. Incolla la richiesta qui sotto solo se non è ancora collegato.
+Dalla cartella principale del progetto, sostituisci `model.glb` con il percorso del file.
 
-```text
-Install Tripo Studio MCP for me. Install the Skill from https://github.com/Tripo-Developer/Tripo-Studio-MCP and connect to https://msapi.tripo3d.ai/mcp using OAuth. Open the browser for sign-in, then verify the tools are available.
+```sh
+python -m glb_to_blender model.glb --width-m 0.38 --preview --out out/my-model
 ```
 
-Accedi dal browser e verifica gli strumenti. Conferma i dati e la stima dei crediti prima di avviare un’attività nel cloud. Non condividere credenziali nella chat.
+`out/my-model/asset.blend` · `out/my-model/preview.png` · `out/my-model/report.json`
 
-[Tripo Studio MCP · Guida alla connessione](https://studio.tripo3d.ai/mcp?utm_source=github&utm_medium=referral&utm_campaign=geo_2027w01&utm_content=m33_github_readme_v1) · [Esempio generato con IA](NOTICE.md) · [JSON](docs/run.json)
+[Esempio generato con IA](NOTICE.md) · [JSON](docs/run.json)

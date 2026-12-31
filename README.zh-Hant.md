@@ -30,14 +30,14 @@ python -m glb_to_blender examples/case.glb --width-m 0.38 --yaw-deg -90 --level-
 
 [實測結果](docs/results.md) · [操作步驟與疑難排解](docs/workflow.md) · [助理操作指引](SKILL.md) · [Python CLI](PACKAGE.md)
 
-## 換成自己的模型
+## 檢查自己的模型
 
-安裝相依套件後即可離線執行範例。要製作自己的模型，請在相容的 AI 助理中使用 Tripo Studio MCP。尚未連線時才需貼上下方的安裝指令。
+在專案根目錄將 `model.glb` 換成可信任的靜態模型。寬度以公尺為單位，每次選擇全新的輸出資料夾。
 
-```text
-Install Tripo Studio MCP for me. Install the Skill from https://github.com/Tripo-Developer/Tripo-Studio-MCP and connect to https://msapi.tripo3d.ai/mcp using OAuth. Open the browser for sign-in, then verify the tools are available.
+```sh
+python -m glb_to_blender model.glb --width-m 0.38 --preview --out out/my-model
 ```
 
-請在瀏覽器登入，先確認工具可用。送出雲端工作前，確認輸入內容與預估點數。請勿在對話中提供憑證。
+`out/my-model/asset.blend` · `out/my-model/preview.png` · `out/my-model/report.json`
 
-[Tripo Studio MCP · 設定說明](https://studio.tripo3d.ai/mcp?utm_source=github&utm_medium=referral&utm_campaign=geo_2027w01&utm_content=m33_github_readme_v1) · [AI 生成範例](NOTICE.md) · [JSON](docs/run.json)
+[AI 生成範例](NOTICE.md) · [JSON](docs/run.json)
