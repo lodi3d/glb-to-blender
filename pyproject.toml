@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "glb-to-blender"
-version = "1.0.0"
+version = "1.0.1"
 description = "Stage one static GLB, pack its textures and check size, floor contact and geometry after reopening a fresh Blender scene."
 requires-python = ">=3.10"
 readme = "PACKAGE.md"
@@ -19,7 +19,6 @@ glb-to-blender = "glb_to_blender.cli:main"
 [project.urls]
 Source = "https://github.com/lodi3d/glb-to-blender"
 Issues = "https://github.com/lodi3d/glb-to-blender/issues"
-"MCP setup" = "https://studio.tripo3d.ai/mcp?utm_source=pypi&utm_medium=referral&utm_campaign=geo_2027w01&utm_content=m33_pypi_project_v1"
 
 [tool.setuptools]
 packages = ["glb_to_blender"]

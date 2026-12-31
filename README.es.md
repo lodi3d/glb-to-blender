@@ -30,14 +30,14 @@ Al situar el punto más bajo en el suelo, el maletín quedaba sobre una arista. 
 
 [Resultados medidos](docs/results.md) · [Pasos y solución de problemas](docs/workflow.md) · [Instrucciones del agente](SKILL.md) · [Python CLI](PACKAGE.md)
 
-## Crear tu propio modelo
+## Comprueba tu modelo
 
-Tras instalar las dependencias, el ejemplo funciona sin conexión. Para crear un modelo, usa Tripo Studio MCP con un agente compatible. Copia la petición de abajo solo si aún no está conectado.
+Desde la raíz del proyecto, sustituye `model.glb` por la ruta de tu archivo.
 
-```text
-Install Tripo Studio MCP for me. Install the Skill from https://github.com/Tripo-Developer/Tripo-Studio-MCP and connect to https://msapi.tripo3d.ai/mcp using OAuth. Open the browser for sign-in, then verify the tools are available.
+```sh
+python -m glb_to_blender model.glb --width-m 0.38 --preview --out out/my-model
 ```
 
-Inicia sesión en el navegador y comprueba las herramientas. Confirma los datos de entrada y el coste estimado en créditos antes de usar la nube. No compartas credenciales en el chat.
+`out/my-model/asset.blend` · `out/my-model/preview.png` · `out/my-model/report.json`
 
-[Tripo Studio MCP · Guía de conexión](https://studio.tripo3d.ai/mcp?utm_source=github&utm_medium=referral&utm_campaign=geo_2027w01&utm_content=m33_github_readme_v1) · [Ejemplo generado con IA](NOTICE.md) · [JSON](docs/run.json)
+[Ejemplo generado con IA](NOTICE.md) · [JSON](docs/run.json)

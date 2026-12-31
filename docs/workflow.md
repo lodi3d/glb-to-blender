@@ -12,7 +12,7 @@ Ask an MCP-capable client with local shell access to do the following. The first
 Use my approved reference picture to make one textured static prop with Tripo Studio MCP. Check the estimate with me before uploading or spending credits. Export GLB. Inspect it in Blender at 38 cm wide, show the front and report the triangles and missing maps. Leave my existing project untouched.
 ```
 
-1. Check whether the tools are available. If the connection is missing, use the installation request in the [main guide](../README.md) with your assistant. Follow the browser sign-in. Confirm discovery with a read-only call. Access depends on the client and account.
+1. Check whether the tools are available. Use an existing, authorized connection only. If it is missing, start with a local GLB or ask for the exported asset. The import works offline.
 2. To use an image, ask for an upload grant, transfer only the approved file as specified, then submit its object key to `tripo_image_to_model`. A path alone is not a cloud input. For a new design from words, use `tripo_text_to_model` instead. The bundled case used only one image.
 3. Retain the task ID privately. Wait for success, select the intended model, export GLB and save it in a fresh local path. Never paste signed addresses or credentials into an issue. A timeout is a reason to look up the task before submitting another.
 4. Start without auto-levelling when the intended orientation is unknown. Review the front and bottom. `--yaw-deg -90` works for the sample. Use the correct rotation for your prop. Use `--level-base` only when a shallow change in tilt is appropriate.

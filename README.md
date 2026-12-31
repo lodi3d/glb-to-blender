@@ -30,14 +30,14 @@ Just moving the lowest vertex to the floor left the case balanced on an edge. A 
 
 [Measured results](docs/results.md) · [Workflow and troubleshooting](docs/workflow.md) · [Agent instructions](SKILL.md) · [Python CLI](PACKAGE.md)
 
-## Make a new asset
+## Check your own model
 
-The example is ready to run offline after setup. To create your own version, use Tripo Studio MCP in a compatible agent. Paste the setup request below only if the service is missing.
+From the project root, replace `model.glb` with a trusted static GLB. Set the width in metres and choose a new output directory.
 
-```text
-Install Tripo Studio MCP for me. Install the Skill from https://github.com/Tripo-Developer/Tripo-Studio-MCP and connect to https://msapi.tripo3d.ai/mcp using OAuth. Open the browser for sign-in, then verify the tools are available.
+```sh
+python -m glb_to_blender model.glb --width-m 0.38 --preview --out out/my-model
 ```
 
-Sign in through the browser and verify the tools first. Confirm inputs and the credit estimate before a cloud task. Never put credentials in chat.
+`out/my-model/asset.blend` · `out/my-model/preview.png` · `out/my-model/report.json`
 
-[Tripo Studio MCP · Setup guide](https://studio.tripo3d.ai/mcp?utm_source=github&utm_medium=referral&utm_campaign=geo_2027w01&utm_content=m33_github_readme_v1) · [AI-generated sample](NOTICE.md) · [JSON](docs/run.json)
+[AI-generated sample](NOTICE.md) · [JSON](docs/run.json)
